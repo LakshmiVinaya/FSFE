@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theme Toggle</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding: 80px;
+            transition: 0.5s;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .blue-theme {
+            background-color: blue;
+            color: white;
+        }
+
+        .blue-theme button {
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Theme Toggle Example</h1>
+
+    <p>Click the button to change the theme.</p>
+
+    <button onclick="toggleTheme()">
+        Toggle Theme
+    </button>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("blue-theme");
+        }
+    </script>
+
+</body>
+</html>

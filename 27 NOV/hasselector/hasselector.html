@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>:has Selector Demo</title>
+
+<style>
+.card {
+    padding: 25px;
+    margin: 20px;
+    border: 3px solid gray;
+    border-radius: 12px;
+    background: white;
+}
+
+/* Select card containing a button */
+.card:has(button) {
+    border-color: blue;
+    background: lightblue;
+}
+
+/* Select card containing an image */
+.card:has(img) {
+    border-color: purple;
+    background: lightgreen;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+
+<h2>:has() Selector Example</h2>
+
+<div class="card">
+    <h3>Card One</h3>
+    <p>This card contains a button.</p>
+    <button>Click Me</button>
+</div>
+
+<div class="card">
+    <h3>Card Two</h3>
+    <p>This card contains an image.</p>
+    <img src="klh.png" alt="Sample">
+</div>
+
+<div class="card">
+    <h3>Card Three</h3>
+    <p>This card contains no button or image.</p>
+</div>
+
+</body>
+</html>

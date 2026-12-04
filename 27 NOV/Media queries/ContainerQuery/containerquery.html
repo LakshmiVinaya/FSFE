@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Container Query Demo</title>
+
+<style>
+.container {
+    container-type: inline-size;
+    width: 90%;
+    max-width: 650px;
+    padding: 15px;
+    background: lightskyblue;
+    border: 2px solid blue;
+}
+
+.card {
+    background: black;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* When container width is 500px or more */
+@container (min-width: 500px) {
+    .card {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        background: #1d4ed8;
+    }
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Container Query Example</h2>
+
+<div class="container">
+
+    <div class="card">
+
+        <img src="image.jpeg"
+             alt="CSS example">
+
+        <div>
+            <h2>Learn CSS</h2>
+            <p>
+                Container queries make components
+                responsive according to their parent.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
