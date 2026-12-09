@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Modules</title>
+        <script type="module">
+        import { add, sub } from './math.js';
+        let sum = add(5, 3);
+        let diff = sub(16, 7);
+        document.getElementById("result").innerHTML =
+    "Sum: " + sum + "<br>" +
+    "Difference: " + diff;  </script>
+</head>
+<body>
+    <h1 id="result">Loading...</h1>
+</body>
+</html>
